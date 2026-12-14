@@ -1,0 +1,14 @@
+services:
+  web:
+    image: nginx:alpine
+    container_name: drift-lab-web
+    ports:
+      - "8088:80"
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: drift-lab-redis
+    ports:
+      - "6388:6379"
+    restart: unless-stopped
